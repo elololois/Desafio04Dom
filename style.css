@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(153, 233, 150);
+
+}
+h1,h2,button,label,li{
+    color: black;
+}
+#card{
+    width: 200px;
+    height: 200px;
+    border: 1px dotted rgb(6, 42, 141);
+    margin:20px;
+}
+
+button{
+    background-color: rgb(134, 199, 236);
+    border: 1px dotted rgb(112, 184, 3);
+}
+input{
+    background-color: rgb(90, 180, 240);
+}
